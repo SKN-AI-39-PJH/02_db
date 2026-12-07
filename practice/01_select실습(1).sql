@@ -30,4 +30,3 @@ select c.category_name, m.category_code, menu_name, menu_price
 from tbl_menu m join tbl_category c
 where m.category_code not in (8,9,10) and menu_price = 13000;
 
-
