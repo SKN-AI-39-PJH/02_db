@@ -198,7 +198,7 @@ select * from location;
 
 select * from employee e
 join department d on e.DEPT_CODE = d.DEPT_ID
-join location l on  d.LOCATION_ID = l.LOCAL_CODE;
+join location l on d.LOCATION_ID = l.LOCAL_CODE;
 
 -- join 순서가 중요하다!
 select * 
